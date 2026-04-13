@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>研修医・若手医師のための不動産担当者ご紹介｜野田FP事務所</title>
+<meta name="description" content="多忙な先生方のご要望に寄り添える担当者を選ぶことで、引越しのストレスを最小限に。登録・ご相談無料。野田FP事務所。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Noto Sans JP',sans-serif;color:#1a1a1a;background:#fff;-webkit-font-smoothing:antialiased;}
+.lp{max-width:480px;margin:0 auto;background:#fff;overflow-x:hidden;}
+
+@keyframes bgDrift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.22,1,.36,1),transform .7s cubic-bezier(.22,1,.36,1);}
+.reveal.on{opacity:1;transform:none;}
+.d1{transition-delay:.08s;}.d2{transition-delay:.16s;}.d3{transition-delay:.24s;}.d4{transition-delay:.32s;}
+
+.nav{position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;background:rgba(255,255,255,0.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(26,109,191,0.1);transition:box-shadow .3s;}
+.nav.up{box-shadow:0 1px 16px rgba(0,0,0,0.07);}
+.nav-name{font-size:13px;font-weight:700;color:#0d3a7a;letter-spacing:0.02em;}
+.nav-sub{font-size:8px;color:#7aaad8;letter-spacing:0.18em;margin-top:1px;}
+.nav-btn{background:#0d3a7a;color:#fff;font-size:11px;font-weight:700;padding:9px 16px;border-radius:3px;text-decoration:none;letter-spacing:0.04em;transition:background .2s;}
+.nav-btn:hover{background:#1a6dbf;}
+
+.hero{background:linear-gradient(150deg,#071e45 0%,#0d3a7a 45%,#1a6dbf 100%);background-size:200% 200%;animation:bgDrift 12s ease infinite;padding:56px 28px 48px;position:relative;overflow:hidden;}
+.hero::before{content:’’;position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(126,200,255,0.1) 0%,transparent 70%);top:-100px;right:-100px;pointer-events:none;}
+.hero-tag{display:inline-block;font-size:10px;letter-spacing:0.14em;color:rgba(255,255,255,0.45);border:1px solid rgba(255,255,255,0.15);padding:5px 12px;border-radius:20px;margin-bottom:20px;animation:fadeUp .9s .1s both;}
+.hero h1{font-family:‘Noto Serif JP’,serif;font-size:27px;font-weight:700;color:#fff;line-height:1.45;margin-bottom:10px;animation:fadeUp .9s .2s both;}
+.hero h1 span{color:#7ec8ff;}
+.hero-desc{font-size:12px;color:rgba(255,255,255,0.6);line-height:1.7;margin-bottom:30px;font-weight:300;animation:fadeUp .9s .3s both;}
+.hero-btn{display:block;background:#fff;color:#0d3a7a;font-size:14px;font-weight:700;padding:15px 20px;border-radius:3px;text-decoration:none;text-align:center;letter-spacing:0.04em;animation:fadeUp .9s .4s both;transition:transform .2s,box-shadow .2s;}
+.hero-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,0.18);}
+.hero-footnote{font-size:10px;color:rgba(255,255,255,0.28);text-align:center;margin-top:8px;animation:fadeUp .9s .5s both;}
+
+.strip{background:#eef5fb;border-top:1px solid #d4e6f5;border-bottom:1px solid #d4e6f5;padding:11px 20px;display:flex;align-items:center;gap:12px;}
+.strip-tag{font-size:10px;font-weight:700;color:#fff;background:#0d3a7a;padding:3px 10px;border-radius:2px;letter-spacing:0.06em;white-space:nowrap;}
+.strip-text{font-size:12px;color:#444;line-height:1.4;}
+
+.sec{padding:44px 24px;}
+.sec-alt{background:#f5f9fd;}
+.sec-label{font-size:9px;letter-spacing:0.22em;color:#7aaad8;font-weight:500;margin-bottom:5px;}
+.sec-title{font-family:‘Noto Serif JP’,serif;font-size:20px;font-weight:700;color:#0d3a7a;line-height:1.45;margin-bottom:24px;}
+
+.pain-items{display:flex;flex-direction:column;gap:7px;margin-bottom:14px;}
+.pain-row{background:#fff;border-left:2px solid #d9534f;border-radius:0 4px 4px 0;padding:11px 14px;display:flex;align-items:flex-start;gap:10px;box-shadow:0 1px 5px rgba(0,0,0,0.04);}
+.pain-x{font-size:11px;font-weight:700;color:#d9534f;flex-shrink:0;margin-top:2px;}
+.pain-t{font-size:13px;color:#222;line-height:1.5;}
+.pain-resolve{background:linear-gradient(130deg,#0d3a7a,#1a6dbf);border-radius:4px;padding:14px 16px;font-size:13px;color:rgba(255,255,255,0.85);line-height:1.6;}
+.pain-resolve strong{color:#fff;font-weight:700;}
+
+.feat-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
+.feat{border-radius:6px;padding:18px 14px;transition:transform .25s,box-shadow .25s;}
+.feat:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(13,58,122,0.12);}
+.feat.lt{background:#fff;border:1px solid #d4e6f5;}
+.feat.dk{background:#0d3a7a;}
+.feat-n{font-size:10px;font-weight:700;letter-spacing:0.12em;margin-bottom:8px;}
+.feat.lt .feat-n{color:rgba(26,109,191,0.3);}
+.feat.dk .feat-n{color:rgba(255,255,255,0.18);}
+.feat-ttl{font-size:13px;font-weight:700;line-height:1.4;margin-bottom:4px;}
+.feat.lt .feat-ttl{color:#0d3a7a;}
+.feat.dk .feat-ttl{color:#fff;}
+.feat-ttl em{font-style:normal;}
+.feat.lt .feat-ttl em{color:#1a6dbf;}
+.feat.dk .feat-ttl em{color:#7ec8ff;}
+.feat-d{font-size:11px;line-height:1.45;}
+.feat.lt .feat-d{color:#999;}
+.feat.dk .feat-d{color:rgba(255,255,255,0.4);}
+
+.flow-list{display:flex;flex-direction:column;}
+.flow-row{display:grid;grid-template-columns:40px 1fr;gap:12px;position:relative;}
+.flow-row:not(:last-child)::before{content:’’;position:absolute;left:19px;top:37px;bottom:-2px;width:1px;background:linear-gradient(to bottom,#c4d8ee,transparent);}
+.flow-circ{width:36px;height:36px;border-radius:50%;background:#0d3a7a;color:#fff;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 3px 10px rgba(13,58,122,0.22);}
+.flow-body{padding:5px 0 24px;}
+.flow-t{font-size:13px;font-weight:700;color:#0d3a7a;margin-bottom:3px;}
+.flow-d{font-size:12px;color:#666;line-height:1.55;}
+
+.faq-list{display:flex;flex-direction:column;gap:7px;}
+.faq-box{border-radius:4px;overflow:hidden;box-shadow:0 1px 7px rgba(13,58,122,0.06);}
+.faq-q{display:flex;gap:11px;padding:12px 14px;background:#fff;border-left:2px solid #1a6dbf;}
+.faq-ql{font-size:13px;font-weight:700;color:#1a6dbf;flex-shrink:0;line-height:1.4;}
+.faq-qt{font-size:13px;font-weight:500;color:#0d3a7a;line-height:1.45;}
+.faq-a{display:flex;gap:11px;padding:11px 14px;background:#f8fbff;border-left:2px solid #dde9f5;}
+.faq-al{font-size:13px;font-weight:700;color:#bbb;flex-shrink:0;line-height:1.4;}
+.faq-at{font-size:12px;color:#555;line-height:1.6;}
+.faq-at b{color:#1a6dbf;font-weight:700;}
+
+.voice-list{display:flex;flex-direction:column;gap:9px;}
+.voice-card{background:#fff;border-radius:6px;padding:16px;box-shadow:0 2px 12px rgba(13,58,122,0.06);transition:transform .2s,box-shadow .2s;}
+.voice-card:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(13,58,122,0.1);}
+.voice-open{font-size:24px;line-height:1;color:#d4e6f5;margin-bottom:2px;font-family:‘Noto Serif JP’,serif;}
+.voice-body{font-size:13px;color:#222;line-height:1.6;}
+.voice-who{margin-top:8px;font-size:11px;color:#aaa;padding-top:7px;border-top:1px solid #f0f0f0;}
+
+.contact{background:linear-gradient(150deg,#071e45 0%,#0d3a7a 45%,#1a6dbf 100%);background-size:200% 200%;animation:bgDrift 12s ease infinite;padding:48px 24px;text-align:center;position:relative;overflow:hidden;}
+.contact::before{content:’’;position:absolute;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(126,200,255,0.08) 0%,transparent 70%);top:-80px;right:-80px;}
+.contact-inner{position:relative;z-index:1;}
+.contact-label{font-size:9px;letter-spacing:0.22em;color:rgba(255,255,255,0.35);margin-bottom:10px;}
+.contact-title{font-family:‘Noto Serif JP’,serif;font-size:20px;font-weight:700;color:#fff;line-height:1.5;margin-bottom:8px;}
+.contact-desc{font-size:12px;color:rgba(255,255,255,0.55);line-height:1.65;margin-bottom:26px;}
+.contact-btn{display:block;background:#fff;color:#0d3a7a;font-size:14px;font-weight:700;padding:16px 20px;border-radius:3px;text-decoration:none;text-align:center;letter-spacing:0.04em;margin-bottom:10px;transition:transform .2s,box-shadow .2s;}
+.contact-btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,0.2);}
+.contact-note{font-size:10px;color:rgba(255,255,255,0.25);}
+
+.footer{background:#04112b;padding:18px 24px;display:flex;align-items:center;justify-content:space-between;}
+.footer-name{font-size:11px;color:rgba(255,255,255,0.35);}
+.footer-copy{font-size:10px;color:rgba(255,255,255,0.18);}
+</style>
+
+</head>
+<body>
+<div class="lp">
+
+<nav class="nav" id="nav">
+  <div>
+    <div class="nav-name">野田FP事務所</div>
+    <div class="nav-sub">FINANCIAL PLANNING</div>
+  </div>
+  <a class="nav-btn" href="https://lin.ee/xMLWR4B" target="_blank">LINE登録（無料）</a>
+</nav>
+
+<div class="hero">
+  <div class="hero-tag">日本医科大学の先生向けご紹介サービス</div>
+  <h1>引っ越しのストレスを、<br><span>最小限</span>に。</h1>
+  <p class="hero-desc">物件探しからお引越し手配まで、LINEだけで完結。<br>多忙な先生の手間を、限りなくゼロへ。</p>
+  <a class="hero-btn" href="https://lin.ee/xMLWR4B" target="_blank">▶ 公式LINEに登録する（無料）</a>
+  <div class="hero-footnote">登録・ご相談無料・登録30秒</div>
+</div>
+
+<div class="strip">
+  <div class="strip-tag">登録無料</div>
+  <div class="strip-text">オンライン内見の相談可能。仲介手数料の割引プランあり。</div>
+</div>
+
+<div class="sec sec-alt">
+  <div class="reveal">
+    <div class="sec-label">PAIN POINTS</div>
+    <div class="sec-title">こんなお悩みは<br>ありませんか？</div>
+  </div>
+  <div class="pain-items">
+    <div class="pain-row reveal d1"><div class="pain-x">✕</div><div class="pain-t">多忙な中、物件探しに時間が取られてしまう</div></div>
+    <div class="pain-row reveal d2"><div class="pain-x">✕</div><div class="pain-t">不動産会社への訪問・何度もの内見が負担</div></div>
+    <div class="pain-row reveal d3"><div class="pain-x">✕</div><div class="pain-t">繁忙期に引越し業者がなかなか見つからない</div></div>
+  </div>
+  <div class="pain-resolve reveal d4">多忙な先生の働き方を知っている担当者を選ぶことで<br><strong>引越しの手間を最小限にできます。</strong></div>
+</div>
+
+<div class="sec">
+  <div class="reveal">
+    <div class="sec-label">FEATURES</div>
+    <div class="sec-title">選ばれる<br>4つの理由</div>
+  </div>
+  <div class="feat-grid">
+    <div class="feat dk reveal d1"><div class="feat-n">01</div><div class="feat-ttl">物件探しが<br><em>LINEで完結</em></div><div class="feat-d">不動産会社に行く手間を削減</div></div>
+    <div class="feat lt reveal d2"><div class="feat-n">02</div><div class="feat-ttl">仲介手数料<br><em>割引</em></div><div class="feat-d">弊所からのご紹介で割引が適用されます</div></div>
+    <div class="feat lt reveal d3"><div class="feat-n">03</div><div class="feat-ttl">専任担当者が<br><em>好みを記録</em></div><div class="feat-d">2回目以降はさらにスムーズ</div></div>
+    <div class="feat lt reveal d4"><div class="feat-n">04</div><div class="feat-ttl">繁忙期も<br><em>引越し業者を手配</em></div><div class="feat-d">提携業者と連携してサポート</div></div>
+  </div>
+</div>
+
+<div class="sec sec-alt">
+  <div class="reveal">
+    <div class="sec-label">HOW IT WORKS</div>
+    <div class="sec-title">ご利用の流れ</div>
+  </div>
+  <div class="flow-list">
+    <div class="flow-row reveal d1"><div class="flow-circ">1</div><div class="flow-body"><div class="flow-t">LINE登録</div><div class="flow-d">公式LINEを友だち追加するだけ。費用は一切かかりません。</div></div></div>
+    <div class="flow-row reveal d2"><div class="flow-circ">2</div><div class="flow-body"><div class="flow-t">LINE連絡</div><div class="flow-d">希望エリア・条件をLINEで送るだけ。提携先の丁寧な不動産担当をご紹介します。</div></div></div>
+    <div class="flow-row reveal d3"><div class="flow-circ">3</div><div class="flow-body"><div class="flow-t">物件提案 <span style="font-size:10px;font-weight:400;color:#7aaad8;">／ 不動産会社</span></div><div class="flow-d">紹介先の不動産担当者が条件に合う物件をご提案。オンライン内見のご案内もサポートします。</div></div></div>
+    <div class="flow-row reveal d4"><div class="flow-circ">4</div><div class="flow-body"><div class="flow-t">契約・引越し <span style="font-size:10px;font-weight:400;color:#7aaad8;">／ 不動産会社</span></div><div class="flow-d">契約手続きから引越し手配まで、不動産担当者がサポートいたします。</div></div></div>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="reveal">
+    <div class="sec-label">FAQ</div>
+    <div class="sec-title">よくある<br>ご質問</div>
+  </div>
+  <div class="faq-list">
+    <div class="faq-box reveal d1"><div class="faq-q"><span class="faq-ql">Q</span><span class="faq-qt">なぜ本サービスを始めたのですか？</span></div><div class="faq-a"><span class="faq-al">A</span><span class="faq-at">「引越しは、時間的な負担が大きい」と複数の先生から聞いたためです。弊所ではお金まわりに限らず先生方のお役に立てることは実施したいと考えております。</span></div></div>
+    <div class="faq-box reveal d2"><div class="faq-q"><span class="faq-ql">Q</span><span class="faq-qt">利用料金はかかりますか？</span></div><div class="faq-a"><span class="faq-al">A</span><span class="faq-at"><b>登録・ご相談は無料</b>です。仲介手数料は割引プランをご用意しております。将来的な資産形成・保険のご相談を、野田にお任せいただければ幸いです。</span></div></div>
+    <div class="faq-box reveal d3"><div class="faq-q"><span class="faq-ql">Q</span><span class="faq-qt">引越しの頻度が多いのですが…</span></div><div class="faq-a"><span class="faq-al">A</span><span class="faq-at">専任担当者が先生の好みを引き継ぐため、2回目以降はさらにスムーズです。</span></div></div>
+    <div class="faq-box reveal d4"><div class="faq-q"><span class="faq-ql">Q</span><span class="faq-qt">日本医科大学以外でも利用できますか？</span></div><div class="faq-a"><span class="faq-al">A</span><span class="faq-at">現在は日本医科大学の先生を中心にサービス提供しておりますが、ご紹介があれば可能な限り対応させていただきます。</span></div></div>
+  </div>
+</div>
+
+<div class="contact">
+  <div class="contact-inner reveal">
+    <div class="contact-label">CONTACT</div>
+    <div class="contact-title">まずはLINEで<br>お気軽にどうぞ。</div>
+    <p class="contact-desc">登録・ご相談は無料。<br>担当者が丁寧にご対応いたします。</p>
+    <a class="contact-btn" href="https://lin.ee/xMLWR4B" target="_blank">▶ 公式LINEに登録する（無料）</a>
+    <div class="contact-note">提供元：野田FP事務所</div>
+  </div>
+</div>
+
+<div class="footer">
+  <div class="footer-name">野田FP事務所</div>
+  <div class="footer-copy">© Noda FP Office</div>
+</div>
+
+</div>
+<script>
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('up',scrollY>10),{passive:true});
+const io=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target);}});},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
